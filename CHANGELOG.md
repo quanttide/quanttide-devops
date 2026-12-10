@@ -8,6 +8,7 @@
 
 ### Changed
 
+- `docs/gallery` `code/init/provider.md` 新增「特殊文件」节：CONTRIBUTING（仓根）必写三条数据纪律（必须用 OSS、禁 `tmp/`、禁依赖 profile 等仓作事实源）、README 两份分工四段、AGENTS 四段，指针至 `1c3732d`
 - 16 个子模块仓改名，用领域全名 `devops-engineering` 取代缩写 `devops`（对齐 `domains/README.md` 领域清单与其他领域的 `-of-` 命名）：essay、brochure、journal、report、roadmap、handbook、tutorial、history、bylaw、specification、context、gallery、intention、insight、archive、profile
 - flutter.md（Service Worker 缓存种子数据）由 `data/profile` 迁往 `docs/gallery` 的 `deploy/`，随迁登记 gallery README 目录与 CHANGELOG；`data/profile` 指针至 `64a6ee9`、`docs/gallery` 指针至 `488e48a`
 - 生命周期「开发」阶段名由 `code` 改为 `develop`，与 `quanttide-code`（软件工程）区分：手册 `stage/code.md` 更名为 `stage/develop.md`，生命周期索引、站内链接、`myst.yml` 目录与意图仓的阶段表同步
