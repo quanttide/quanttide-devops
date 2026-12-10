@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `docs/gallery` 新增 `release/contract.md` 发布契约（版本号归一化、三份事实源一致、三阶段发布、回滚与预检七项），新开发布阶段，指针至 `1bced7e`
+
 ### Changed
 
 - 16 个子模块仓改名，用领域全名 `devops-engineering` 取代缩写 `devops`（对齐 `domains/README.md` 领域清单与其他领域的 `-of-` 命名）：essay、brochure、journal、report、roadmap、handbook、tutorial、history、bylaw、specification、context、gallery、intention、insight、archive、profile
