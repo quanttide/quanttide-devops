@@ -45,7 +45,7 @@ data/   → 当数据用的（结构化记录）
 
 ## 工作纪律
 
-**必须使用 devops skill 或 `qtcloud-devops` CLI 自举管理 DevOps 活动。**
+**必须使用 `qtcloud-devops` skill（`apps/qtcloud-devops/assets/skills/`，前缀 `qtcloud-devops`）或 `qtcloud-devops` CLI 自举管理 DevOps 活动。**
 
 遵守已定义的范围划分，所有 DevOps 操作通过工具闭环，不绕开工具手动执行。
 
