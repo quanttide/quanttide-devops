@@ -8,7 +8,7 @@
 
 ### Changed
 
-- `docs/gallery` `code/init/provider.md` 路由规则改为禁带 `/api/v1` 一类前缀（不带版本段与应用段，路径直接以资源开头），工作流示例同步；指针至 `14b7dba`
+- `docs/gallery` `code/init/provider.md` 路由规则改为禁带 `/api/v1` 一类前缀（不带版本段与应用段，路径直接以资源开头），工作流示例同步；指针至 `19eeb8d`
 - `docs/gallery` `code/init/provider.md` 新增「特殊文件」节：CONTRIBUTING（仓根）必写三条数据纪律（必须用 OSS、禁 `tmp/`、禁依赖 profile 等仓作事实源）、README 两份分工四段、AGENTS 四段，指针至 `1c3732d`
 - 16 个子模块仓改名，用领域全名 `devops-engineering` 取代缩写 `devops`（对齐 `domains/README.md` 领域清单与其他领域的 `-of-` 命名）：essay、brochure、journal、report、roadmap、handbook、tutorial、history、bylaw、specification、context、gallery、intention、insight、archive、profile
 - flutter.md（Service Worker 缓存种子数据）由 `data/profile` 迁往 `docs/gallery` 的 `deploy/`，随迁登记 gallery README 目录与 CHANGELOG；`data/profile` 指针至 `64a6ee9`、`docs/gallery` 指针至 `488e48a`
