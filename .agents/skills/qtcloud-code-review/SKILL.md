@@ -1,13 +1,13 @@
 ---
-name: code-review
+name: qtcloud-code-review
 description: 代码审查。使用 qtcloud-code review 命令对指定目录进行静态代码分析，检测长函数、长参数列表、unsafe 块、未用变量、缺少测试等问题。
 ---
 
-# code-review — 代码审查
+# qtcloud-code-review — 代码审查
 
 > 使用 `qtcloud-code review` 对源码目录执行静态分析检测。
 >
-> 与 `qtcloud-devops code audit` 的分工：devops 做文本级门禁（红/绿），code-review 做 AST 级诊断（精确到行号）。
+> 与 `qtcloud-devops code audit` 的分工：devops 做文本级门禁（红/绿），qtcloud-code-review 做 AST 级诊断（精确到行号）。
 
 ## 命令
 
