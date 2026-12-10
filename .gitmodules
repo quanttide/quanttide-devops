@@ -9,53 +9,53 @@
 	url = https://github.com/quanttide/quanttide-devops-lab.git
 [submodule "docs/essay"]
 	path = docs/essay
-	url = https://github.com/quanttide/quanttide-essay-of-devops.git
+	url = https://github.com/quanttide/quanttide-essay-of-devops-engineering.git
 [submodule "data/brochure"]
 	path = data/brochure
-	url = https://github.com/quanttide/quanttide-brochure-of-devops.git
+	url = https://github.com/quanttide/quanttide-brochure-of-devops-engineering.git
 [submodule "data/journal"]
 	path = data/journal
-	url = https://github.com/quanttide/quanttide-journal-of-devops.git
+	url = https://github.com/quanttide/quanttide-journal-of-devops-engineering.git
 [submodule "data/report"]
 	path = data/report
-	url = https://github.com/quanttide/quanttide-report-of-devops.git
+	url = https://github.com/quanttide/quanttide-report-of-devops-engineering.git
 [submodule "data/roadmap"]
 	path = data/roadmap
-	url = https://github.com/quanttide/quanttide-roadmap-of-devops.git
+	url = https://github.com/quanttide/quanttide-roadmap-of-devops-engineering.git
 [submodule "docs/handbook"]
 	path = docs/handbook
-	url = https://github.com/quanttide/quanttide-handbook-of-devops.git
+	url = https://github.com/quanttide/quanttide-handbook-of-devops-engineering.git
 [submodule "docs/tutorial"]
 	path = docs/tutorial
-	url = https://github.com/quanttide/quanttide-tutorial-of-devops.git
+	url = https://github.com/quanttide/quanttide-tutorial-of-devops-engineering.git
 [submodule "data/history"]
 	path = data/history
-	url = https://github.com/quanttide/quanttide-history-of-devops.git
+	url = https://github.com/quanttide/quanttide-history-of-devops-engineering.git
 [submodule "docs/bylaw"]
 	path = docs/bylaw
-	url = https://github.com/quanttide/quanttide-bylaw-of-devops.git
+	url = https://github.com/quanttide/quanttide-bylaw-of-devops-engineering.git
 [submodule "docs/specification"]
 	path = docs/specification
-	url = https://github.com/quanttide/quanttide-specification-of-devops.git
+	url = https://github.com/quanttide/quanttide-specification-of-devops-engineering.git
 [submodule "apps/qtcloud"]
 	path = apps/qtcloud
 	url = https://github.com/quanttide/qtcloud.git
 [submodule "data/context"]
 	path = data/context
-	url = https://github.com/quanttide/quanttide-context-of-devops.git
+	url = https://github.com/quanttide/quanttide-context-of-devops-engineering.git
 [submodule "docs/gallery"]
 	path = docs/gallery
-	url = https://github.com/quanttide/quanttide-gallery-of-devops.git
+	url = https://github.com/quanttide/quanttide-gallery-of-devops-engineering.git
 
 [submodule "data/intention"]
 	path = data/intention
-	url = https://github.com/quanttide/quanttide-intention-of-devops.git
+	url = https://github.com/quanttide/quanttide-intention-of-devops-engineering.git
 [submodule "data/insight"]
 	path = data/insight
-	url = https://github.com/quanttide/quanttide-insight-of-devops.git
+	url = https://github.com/quanttide/quanttide-insight-of-devops-engineering.git
 [submodule "data/archive"]
 	path = data/archive
-	url = https://github.com/quanttide/quanttide-archive-of-devops.git
+	url = https://github.com/quanttide/quanttide-archive-of-devops-engineering.git
 [submodule "data/profile"]
 	path = data/profile
-	url = https://github.com/quanttide/quanttide-profile-of-devops.git
+	url = https://github.com/quanttide/quanttide-profile-of-devops-engineering.git

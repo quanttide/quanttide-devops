@@ -4,6 +4,7 @@
 
 ### Changed
 
+- 16 个子模块仓改名，用领域全名 `devops-engineering` 取代缩写 `devops`（对齐 `domains/README.md` 领域清单与其他领域的 `-of-` 命名）：essay、brochure、journal、report、roadmap、handbook、tutorial、history、bylaw、specification、context、gallery、intention、insight、archive、profile
 - flutter.md（Service Worker 缓存种子数据）由 `data/profile` 迁往 `docs/gallery` 的 `deploy/`，随迁登记 gallery README 目录与 CHANGELOG；`data/profile` 指针至 `64a6ee9`、`docs/gallery` 指针至 `488e48a`
 - 生命周期「开发」阶段名由 `code` 改为 `develop`，与 `quanttide-code`（软件工程）区分：手册 `stage/code.md` 更名为 `stage/develop.md`，生命周期索引、站内链接、`myst.yml` 目录与意图仓的阶段表同步
 - 命令改名 `code` → `develop` 未随本次实施，单独排期：已在 `qtcloud-devops` 的 `src/cli/ROADMAP.md` 立项（`[0.13.0]`，破坏性），当前命令仍为 `code`
