@@ -4,6 +4,7 @@
 
 ### Added
 
+- `apps/qtcloud-devops` 发布链路修三处缺陷：预发布版本自动带 `--prerelease`、CHANGELOG 空版本段拦截并回填、版本一致性判断忽略构建号（pubspec `0.1.0+4` 不再误报冲突）
 - `docs/gallery` 新增 `release/contract.md` 发布契约（版本号归一化、三份事实源一致、三阶段发布、回滚与预检七项），新开发布阶段，指针至 `1bced7e`
 
 ### Changed
