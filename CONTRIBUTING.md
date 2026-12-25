@@ -7,7 +7,6 @@
 | 子模组 | 路径 | 用途 |
 |--------|------|------|
 | qtcloud-devops | `apps/qtcloud-devops` | DevOps CLI 工具 |
-| qtcloud | `apps/qtcloud` | 量潮云平台 |
 | devops-toolkit | `packages/quanttide-devops-toolkit` | DevOps 工具包 SDK |
 | laboratory | `examples/quanttide-devops-lab` | 实验室 |
 | gallery | `docs/gallery` | 量潮 DevOps 案例 |
